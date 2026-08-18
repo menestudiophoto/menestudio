@@ -1,0 +1,68 @@
+{
+  "entities": {
+    "packages": {
+      "title": "Packages",
+      "description": "Studio photo price packages",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "price": { "type": "number" },
+        "duration": { "type": "string" },
+        "maxPeople": { "type": "number" },
+        "features": { "type": "array", "items": { "type": "string" } },
+        "backdropOptions": { "type": "array", "items": { "type": "string" } },
+        "imageUrl": { "type": "string" },
+        "isPopular": { "type": "boolean" },
+        "badgeText": { "type": "string" }
+      },
+      "required": ["id", "title", "category", "price"]
+    },
+    "bookings": {
+      "title": "Bookings",
+      "description": "Customer booking records",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "customerName": { "type": "string" },
+        "customerPhone": { "type": "string" },
+        "customerEmail": { "type": "string" },
+        "packageName": { "type": "string" },
+        "packageId": { "type": "string" },
+        "totalPrice": { "type": "number" },
+        "downPaymentAmount": { "type": "number" },
+        "bookingDate": { "type": "string" },
+        "bookingTime": { "type": "string" },
+        "numberOfPeople": { "type": "number" },
+        "notes": { "type": "string" },
+        "bookingStatus": { "type": "string" },
+        "paymentStatus": { "type": "string" },
+        "paymentMethod": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "customerName", "customerPhone", "packageName", "bookingDate", "bookingTime"]
+    },
+    "gallery": {
+      "title": "Gallery",
+      "description": "Studio photo portfolio gallery",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "tags": { "type": "array", "items": { "type": "string" } }
+      },
+      "required": ["id", "title", "imageUrl"]
+    },
+    "settings": {
+      "title": "Settings",
+      "description": "Studio global configurations (hero banner, payment, admin pin)",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" }
+      }
+    }
+  }
+}
